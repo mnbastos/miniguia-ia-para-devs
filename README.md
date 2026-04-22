@@ -121,7 +121,7 @@ O diferencial está na forma como fazemos perguntas e validamos as respostas.
 
 ## 🔗 Link do NotebookLM
 
-(Adicione aqui o link do seu material)
+(https://notebooklm.google.com/notebook/4899804c-8123-4c38-b522-60975367d2f3)
 
 ---
 
